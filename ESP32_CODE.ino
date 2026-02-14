@@ -4,10 +4,10 @@
 #include <ArduinoJson.h> // You MUST install "ArduinoJson" library via Library Manager
 
 // --- USER CONFIGURATION ---
-const char* ssid = "GNXS-2.4G-857B02";
-const char* password = "B48618857B02";
+const char* ssid = "KFON_Wi-Fi-Mubeen";
+const char* password = "mubeen4275";
 // YOUR LAPTOP IP (Check via ipconfig/ifconfig). KEEP THE PORT 3000.
-String serverBaseUrl = "http://192.168.1.40:3000/api/esp32"; 
+String serverBaseUrl = "http://192.168.1.36:3000/api/esp32"; 
 
 // --- PINS (RX2=16, TX2=17 for your specific board) ---
 HardwareSerial mySerial(2);
